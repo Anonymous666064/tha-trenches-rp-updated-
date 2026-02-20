@@ -1,0 +1,20 @@
+[build]
+functions = "netlify/functions"
+
+[functions]
+node_bundler = "esbuild"
+external_node_modules = ["socket.io"]
+
+[functions.socket-server]
+included_files = ["netlify/functions/socket-server.js"]
+
+[[redirects]]
+from = "/socket.io/*"
+to = "/.netlify/functions/socket-server"
+status = 200
+force = true
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200

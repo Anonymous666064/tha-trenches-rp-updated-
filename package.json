@@ -1,0 +1,17 @@
+{
+  "name": "tha-trenches-rp",
+  "version": "1.0.0",
+  "description": "Multiplayer 3D driving game",
+  "main": "index.html",
+  "scripts": {
+    "start": "netlify dev",
+    "build": "echo 'No build required'"
+  },
+  "dependencies": {
+    "socket.io": "^4.5.4",
+    "socket.io-client": "^4.5.4"
+  },
+  "devDependencies": {
+    "netlify-cli": "^15.0.0"
+  }
+}
